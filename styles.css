@@ -1,0 +1,473 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background-color: rgb(210, 210, 210);
+    width: 100%;
+    height: 1000px;
+}
+
+header {
+    font-family: "Roboto", sans-serif;
+    width: 100%;
+    height: 30%;
+    background-image: url('img/header.png');
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
+
+#header_text {
+    padding: 48px 60px;
+    border-radius: 6px;
+    color: white;
+    font-size: 25px;
+}
+.header-text-category {
+    font-size: 15px;
+    color: rgb(235, 235, 235);
+}
+.seans-btn {
+    text-decoration: none;
+    background-color: red;
+    color: white;
+    font-size: 17px;
+    width: 200px;
+    height: 40px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 2px solid;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.seans-btn:hover {
+    cursor: pointer;
+    background-color: rgb(198, 28, 47);
+    transform: scale(1.05);  
+    
+}
+
+
+
+
+
+
+
+
+#services {
+  background-color: #f7f7f7;
+  padding: 80px 0;
+  text-align: center;
+}
+#services h2 {
+  font-size: 36px;
+  color: #0f2b46;
+  margin-bottom: 10px;
+}
+
+.services-grid {
+  display: flex;
+  margin-top: 20px; 
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8%;
+}
+.service-card {
+    width: 20%;
+    height: 30%;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;             /* 2=CB@VH=V9 2V4ABC? */
+    box-sizing: border-box;
+
+    
+}
+.service-card img {
+    width: 20%;
+    height: 10%;
+}
+.service-card button {
+    margin-top: 10px;
+    width: 98%;
+    height: 25px;
+    font-size: 15px;
+    color: white;
+    background-color: red;
+    border-radius: 8px;
+    border: 1px solid white;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.service-card button:hover {
+    cursor: pointer;
+    background-color: rgb(198, 28, 47);
+    transform: scale(1.05);  
+    
+}
+
+
+
+
+
+
+
+
+.services-grid_perfect {
+    display: flex;
+    margin-top: 20px; 
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8%;
+}
+
+
+.service-card_perfect {
+    width: 20%;
+    height: 30%;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;             /* 2=CB@VH=V9 2V4ABC? */
+    box-sizing: border-box;
+}
+.service-card_perfect img {
+    float: left;
+    width: 20%;
+    height: 10%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.comment_user {
+    font-family: "Roboto", sans-serif;
+    width: 35%;
+    height: 350px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;             /* 2=CB@VH=V9 2V4ABC? */
+    box-sizing: border-box;
+}
+.comment_user img {
+    float: left;
+    width: 30px;
+    height: 30px;
+}
+.comment_input {
+    margin-top: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    
+
+}
+
+.services-grid_perfect_user_staff {
+    display: flex;
+    margin-top: 20px; 
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8%;
+}
+
+.form_user {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Roboto", sans-serif;
+    width: 35%;
+    height: 350px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;             /* 2=CB@VH=V9 2V4ABC? */
+    box-sizing: border-box;
+}
+
+.form_user input {
+    
+    margin-top: 15PX;
+    width: 100%;
+    padding: 7px;
+    color: black;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px; 
+}
+.form_user textarea {
+    margin-top: 15PX;
+    width: 100%;
+    padding: 7px;
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    border-radius: 10px; 
+    
+}
+.form_user button {
+    margin-top: 15PX;
+    width: 100%;
+    padding: 7PX;
+    background-color: red;
+    color: white;
+    border: 2px solid black;
+    border-radius: 10px; 
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.form_user button:hover {
+    cursor: pointer;
+    background-color: rgb(198, 28, 47);
+    transform: scale(1.05);  
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+/* 📱 Адаптація для телефонів (до 768px) */
+/* 🌐 До 1024px — планшети, невеликі ноутбуки */
+/* 💻 1024px — великі планшети, невеликі ноутбуки */
+@media (max-width: 1024px) {
+  body {
+    font-size: 22px;
+    line-height: 1.5;
+  }
+
+  header {
+    text-align: center;
+    background-position: center;
+    background-attachment: scroll;
+  }
+
+  #header_text {
+    font-size: 28px;
+    padding: 35px 20px;
+  }
+
+  .seans-btn {
+    width: 60%;
+    height: 60px;
+    font-size: 22px;
+    border-radius: 12px;
+  }
+
+  .service-card,
+  .service-card_perfect,
+  .form_user,
+  .comment_user {
+    width: 42%;
+    height: auto;
+    padding: 30px;
+    font-size: 22px;
+  }
+
+  .service-card img,
+  .service-card_perfect img {
+    width: 85px;
+    height: 85px;
+    float: none;
+    display: block;
+    margin: 0 auto 15px auto;
+  }
+
+  .services-grid,
+  .services-grid_perfect,
+  .services-grid_perfect_user_staff {
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+  }
+
+  input,
+  textarea {
+    font-size: 22px;
+    padding: 15px;
+  }
+
+  button,
+  .form_user button,
+  .service-card button {
+    font-size: 22px;
+    padding: 14px;
+    min-height: 60px;
+    border-radius: 12px;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-size: 28px;
+  }
+
+  p, label {
+    font-size: 22px;
+  }
+}
+
+
+/* 📱 768px — звичайні телефони, вертикальна орієнтація */
+@media (max-width: 768px) {
+  body {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  #header_text {
+    font-size: 24px;
+    padding: 30px 15px;
+  }
+
+  .seans-btn {
+    width: 80%;
+    height: 60px;
+    font-size: 21px;
+    border-radius: 10px;
+  }
+
+  .service-card,
+  .service-card_perfect,
+  .form_user,
+  .comment_user {
+    width: 90%;
+    height: auto;
+    padding: 25px;
+    border-radius: 12px;
+    font-size: 20px;
+  }
+
+  .services-grid,
+  .services-grid_perfect,
+  .services-grid_perfect_user_staff {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .service-card img,
+  .service-card_perfect img {
+    width: 75px;
+    height: 75px;
+    margin-bottom: 10px;
+  }
+
+  input,
+  textarea,
+  .form_user input,
+  .form_user textarea {
+    font-size: 20px;
+    padding: 14px;
+    border-radius: 10px;
+  }
+
+  button,
+  .form_user button,
+  .service-card button {
+    font-size: 21px;
+    padding: 15px 0;
+    min-height: 60px;
+  }
+
+  h1, h2, h3 {
+    font-size: 26px;
+  }
+
+  p, label {
+    font-size: 20px;
+  }
+}
+
+
+/* 📞 480px — маленькі телефони */
+@media (max-width: 480px) {
+  body {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  header {
+    text-align: center;
+  }
+
+  #header_text {
+    font-size: 22px;
+    padding: 20px 10px;
+  }
+
+  .seans-btn {
+    width: 90%;
+    height: 65px;
+    font-size: 20px;
+    border-radius: 10px;
+  }
+
+  .service-card,
+  .service-card_perfect,
+  .form_user,
+  .comment_user {
+    width: 92%;
+    height: auto;
+    padding: 20px;
+    font-size: 18px;
+  }
+
+  .services-grid,
+  .services-grid_perfect,
+  .services-grid_perfect_user_staff {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .service-card img,
+  .service-card_perfect img {
+    width: 65px;
+    height: 65px;
+  }
+
+  input,
+  textarea {
+    font-size: 18px;
+    padding: 12px;
+    border-radius: 10px;
+  }
+
+  button,
+  .form_user button,
+  .service-card button {
+    font-size: 19px;
+    padding: 14px 0;
+    min-height: 60px;
+  }
+
+  h1, h2, h3 {
+    font-size: 24px;
+  }
+
+  p, label {
+    font-size: 18px;
+  }
+}
+
+
